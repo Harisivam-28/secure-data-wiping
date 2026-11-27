@@ -147,6 +147,5 @@ Once started:
 | `GET` | `/api/audit` | Cryptographic audit trail logs |
 | `GET` | `/api/audit/verify` | Verify SHA-256 chain of custody integrity |
 | `GET` | `/api/reports` | List generated compliance reports |
-| `POST`| `/api/reports/generate` | Generate forensic recovery / sanitization report |
-| `GET` | `/api/reports/{id}/pdf` | Download official forensic PDF report |
+
 

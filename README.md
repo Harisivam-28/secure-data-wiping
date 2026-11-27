@@ -146,6 +146,6 @@ Once started:
 | `GET` | `/api/verification` | System-wide integrity verification center |
 | `GET` | `/api/audit` | Cryptographic audit trail logs |
 | `GET` | `/api/audit/verify` | Verify SHA-256 chain of custody integrity |
-| `GET` | `/api/reports` | List generated compliance reports |
+
 
 

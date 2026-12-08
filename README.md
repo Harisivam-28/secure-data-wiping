@@ -27,7 +27,7 @@ DataShield Forensics is an enterprise digital forensics and NIST/DoD-compliant d
   * **MP3 Audio** (`ID3`)
   * **Plaintext logs**
 * **Explainable Confidence Scoring**: Evaluates headers, footers, entropy bounds, and fragment continuity.
-* **Destination Separation Rule**: Ensures recovered files can never be written back to the source evidence device.
+
 
 ### 4. Certified Data Sanitization Engine (`org.datashield.erasure`)
 * **DoD 5220.22-M (3-Pass Overwrite)**: Zero-fill, Ones-fill, Random pattern.

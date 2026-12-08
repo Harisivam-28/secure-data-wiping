@@ -39,10 +39,6 @@ DataShield Forensics is an enterprise digital forensics and NIST/DoD-compliant d
 * Real physical storage hardware detection via OS commands (`diskutil` on macOS, `lsblk` on Linux).
 * Automatic safety identification to protect internal system disks.
 
-### 6. Full REST API & Web UI Server (`org.datashield.server`)
-* Zero-dependency HTTP server built using Java 17 `com.sun.net.httpserver`.
-* Serves the complete REST API (Cases, Evidence, Recovery, Sanitization, Auditing, Verification).
-* Serves the static production Single Page Application (SPA) frontend with client-side routing fallback.
 
 ---
 

@@ -26,7 +26,7 @@ DataShield Forensics is an enterprise digital forensics and NIST/DoD-compliant d
   * **MP4 Video** (`ftyp` ... `moov`)
   * **MP3 Audio** (`ID3`)
   * **Plaintext logs**
-
+* **Explainable Confidence Scoring**: Evaluates headers, footers, entropy bounds, and fragment continuity.
 
 
 ### 4. Certified Data Sanitization Engine (`org.datashield.erasure`)

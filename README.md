@@ -17,16 +17,6 @@ DataShield Forensics is an enterprise digital forensics and NIST/DoD-compliant d
   $$\text{hash}_n = \text{SHA-256}(\text{id} \parallel \text{timestamp} \parallel \text{user} \parallel \text{caseId} \parallel \text{action} \parallel \text{details} \parallel \text{hash}_{n-1})$$
 * Fast audit chain validation detecting any insertion, deletion, or record tampering.
 
-### 3. Signature Carving & File Recovery Engine (`org.datashield.recovery`)
-* Multi-format binary scanner supporting:
-  * **JPEG Images** (`FF D8 FF` ... `FF D9`)
-  * **PNG Images** (`89 50 4E 47` ... `49 45 4E 44`)
-  * **PDF Documents** (`%PDF` ... `%%EOF`)
-  * **ZIP Archives / Office DOCX/XLSX** (`50 4B 03 04` ... `50 4B 05 06`)
-  * **MP4 Video** (`ftyp` ... `moov`)
-  * **MP3 Audio** (`ID3`)
-  * **Plaintext logs**
-* **Explainable Confidence Scoring**: Evaluates headers, footers, entropy bounds, and fragment continuity.
 
 
 ### 4. Certified Data Sanitization Engine (`org.datashield.erasure`)
